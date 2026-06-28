@@ -1,0 +1,58 @@
+name: bihar_bus_saathi
+description: Bihar Bus Tracking & Schedule App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Navigation
+  go_router: ^13.0.1
+  
+  # Animations
+  flutter_staggered_animations: ^1.1.0
+  
+  # UI Components
+  google_fonts: ^6.1.0
+  
+  # Utilities
+  intl: ^0.18.1
+  
+  # Launcher Icons & Splash
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  # ✅ ASSETS - Logo ke liye
+  assets:
+    - assets/icons/
+
+# ✅ LAUNCHER ICONS - Phone Home Screen Icon
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/logo.png"
+  adaptive_icon_background: "#FF6B00"
+  adaptive_icon_foreground: "assets/icons/logo.png"
+  remove_alpha_ios: true
+
+# ✅ SPLASH SCREEN - App Start Screen
+flutter_native_splash:
+  color: "#FF6B00"
+  image: assets/icons/logo.png
+  android: true
+  ios: true
+  android_gravity: center
+  ios_content_mode: center
+  fullscreen: true
